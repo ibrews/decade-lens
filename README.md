@@ -62,7 +62,7 @@ Composition contract (per `~/knowledge/intelligence/techniques/hyperframes-from-
 ## VO / audio
 
 Draft narration shipped 2026-07-02: a cloned-voice F5-TTS reading of the nine voice-over
-clips timed in `SCRIPT.md` (nine clips spread over the eight beats), saved as `assets/vo.wav`
+clips timed in `SCRIPT.md` (spread over the eight beats), saved as `assets/vo.wav`
 and added to `decade-lens.mp4` with ffmpeg after `hyperframes render`. `index.html` itself
 stays silent on purpose: any `<audio>` element in the composition breaks HyperFrames
 rendering past the first beat (see the note at the top of `SCRIPT.md` and the comment in the
