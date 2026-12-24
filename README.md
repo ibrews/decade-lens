@@ -61,12 +61,13 @@ Composition contract (per `~/knowledge/intelligence/techniques/hyperframes-from-
 
 ## VO / audio
 
-Draft narration shipped 2026-07-02: an F5-TTS clone-voice read of the nine-clip VO cut in
-`SCRIPT.md`, saved as `assets/vo.wav` and muxed onto `decade-lens.mp4` with ffmpeg after
-`hyperframes render`. `index.html` itself stays silent on purpose: any `<audio>` element in
-the composition breaks HyperFrames rendering past the first beat (see the note at the top of
-`SCRIPT.md` and the comment in the live-viewing harness). It is a draft for A/B; the same
-nine lines and timings can be re-recorded.
+Draft narration shipped 2026-07-02: a cloned-voice F5-TTS reading of the nine voice-over
+clips timed in `SCRIPT.md` (nine clips spread over the eight beats), saved as `assets/vo.wav`
+and added to `decade-lens.mp4` with ffmpeg after `hyperframes render`. `index.html` itself
+stays silent on purpose: any `<audio>` element in the composition breaks HyperFrames
+rendering past the first beat (see the note at the top of `SCRIPT.md` and the comment in the
+live-viewing harness). The narration is a draft for A/B comparison; the same nine lines and
+timings can be re-recorded.
 
 ## KB sources
 
